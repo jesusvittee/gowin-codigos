@@ -1,0 +1,24 @@
+
+// CONEXIONES FÍSICAS (6 CABLES):
+// 1. Tang Nano 3V3    -> MCP4725 VCC
+// 2. Tang Nano GND    -> MCP4725 GND (superior)
+// 3. Tang Nano Pin 25 -> MCP4725 SDA
+// 4. Tang Nano Pin 27 -> MCP4725 SCL
+// 5. MCP4725 OUT      -> Buzzer + (pata positiva)
+// 6. MCP4725 GND      -> Buzzer - (pata negativa)
+
+
+IO_LOC "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "btn_song1" 3;
+IO_PORT "btn_song1" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+IO_LOC "btn_song2" 4;
+IO_PORT "btn_song2" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+IO_LOC "sda" 25;
+IO_PORT "sda" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+IO_LOC "scl" 27;
+IO_PORT "scl" IO_TYPE=LVCMOS33 PULL_MODE=NONE;

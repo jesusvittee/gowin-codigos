@@ -1,8 +1,8 @@
--d C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_microprocesador4bits_0 a 63\impl\gwsynthesis\microprocesador4bits.vg
+-d C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_program.mem\impl\gwsynthesis\microprocesador4bits.vg
 -p GW1NR-9C-QFN88P-6
 -pn GW1NR-LV9QN88PC6/I5
--cst C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_microprocesador4bits_0 a 63\src\microprocesador4bits.cst
--cfg C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_microprocesador4bits_0 a 63\impl\pnr\device.cfg
+-cst C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_program.mem\src\microprocesador4bits.cst
+-cfg C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_17_program.mem\impl\pnr\device.cfg
 -bit
 -tr
 -ph

@@ -1,16 +1,16 @@
 GowinSynthesis start
 Running parser ...
-Analyzing Verilog file 'C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\clkdiv.v'
-Analyzing Verilog file 'C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\top.v'
-Undeclared symbol 'clk', assumed default net type 'wire'("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\top.v":23)
-Analyzing Verilog file 'C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\contador4bits.v'
-Analyzing Verilog file 'C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\Display7Segmentos.v'
-Compiling module 'top'("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\top.v":1)
-Compiling module 'clkdiv'("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\clkdiv.v":1)
-WARN  (EX3791) : Expression size 29 truncated to fit in target size 28("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\clkdiv.v":17)
-Compiling module 'contador4bits'("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\contador4bits.v":1)
-WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\contador4bits.v":11)
-Compiling module 'Display7Segmentos'("C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\Display7Segmentos.v":1)
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\Display7Segmentos.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\clkdiv.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\contador4bits.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\top.v'
+Undeclared symbol 'clk', assumed default net type 'wire'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\top.v":23)
+Compiling module 'top'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\top.v":1)
+Compiling module 'clkdiv'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\clkdiv.v":1)
+WARN  (EX3791) : Expression size 29 truncated to fit in target size 28("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\clkdiv.v":17)
+Compiling module 'contador4bits'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\contador4bits.v":1)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\contador4bits.v":11)
+Compiling module 'Display7Segmentos'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\Display7Segmentos.v":1)
 NOTE  (EX0101) : Current top module is "top"
 [5%] Running netlist conversion ...
 Running device independent optimization ...
@@ -28,6 +28,6 @@ Running technical mapping ...
 [75%] Tech-Mapping Phase 2 completed
 [80%] Tech-Mapping Phase 3 completed
 [90%] Tech-Mapping Phase 4 completed
-[95%] Generate netlist file "C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\impl\gwsynthesis\DisplayContador.vg" completed
-[100%] Generate report file "C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\impl\gwsynthesis\DisplayContador_syn.rpt.html" completed
+[95%] Generate netlist file "C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\impl\gwsynthesis\DisplayContador.vg" completed
+[100%] Generate report file "C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\impl\gwsynthesis\DisplayContador_syn.rpt.html" completed
 GowinSynthesis finish

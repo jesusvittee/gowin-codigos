@@ -20,5 +20,5 @@ always @(posedge clk or posedge clr) // siempre que cambia el clk o el clr, se e
     //assign clk421875 = q[5]; // 421875 Hz
     //assign clk1647 = q[13]; // 1647 Hz
     //assign clk080 = q[24]; // 0.8 Hz */
-    assign clk020 = q[24]; // 0.2 Hz  
+    assign clk020 = q[21]; // 0.2 Hz  
 endmodule

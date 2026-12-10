@@ -1,25 +1,28 @@
-//Copyright (C)2014-2025 Gowin Semiconductor Corporation.
-//All rights reserved. 
-//File Title: Physical Constraints file
-//Tool Version: V1.9.11.03 Education
-//Part Number: GW1NR-LV9QN88PC6/I5
-//Device: GW1NR-9
-//Device Version: C
-//Created Time: Mon 09 14 20:32:02 2026
+// Archivo de restricciones físicas (.cst)
+// Descripción: Asignación de pines (IO_LOC) y configuración eléctrica (IO_PORT) a 1.8V con Pull-Up para divisor_frecuencia_6salidas_opt.
 
-IO_LOC "clk_1hz" 16;
-IO_PORT "clk_1hz" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "clk_10hz" 15;
-IO_PORT "clk_10hz" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "clk_1k" 14;
-IO_PORT "clk_1k" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "clk_100k" 13;
-IO_PORT "clk_100k" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "clk_1m" 11;
-IO_PORT "clk_1m" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "clk_13m5" 10;
-IO_PORT "clk_13m5" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
-IO_LOC "reset" 3;
-IO_PORT "reset" IO_TYPE=LVCMOS18 PULL_MODE=UP BANK_VCCIO=1.8;
-IO_LOC "clk_27mhz" 52;
+// --- Entradas ---
+IO_LOC "clk_27mhz" 52;                                             // Reloj maestro (27 MHz) en el pin 52
 IO_PORT "clk_27mhz" IO_TYPE=LVCMOS18 PULL_MODE=UP BANK_VCCIO=1.8;
+
+IO_LOC "reset" 3;                                                  // Señal de reset en el pin 3
+IO_PORT "reset" IO_TYPE=LVCMOS18 PULL_MODE=UP BANK_VCCIO=1.8;
+
+// --- Salidas de reloj dividido (Corriente de manejo: 8 mA) ---
+IO_LOC "clk_13m5" 10;                                              // Salida 13.5 MHz en el pin 10
+IO_PORT "clk_13m5" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+IO_LOC "clk_1m" 11;                                                // Salida 1 MHz en el pin 11
+IO_PORT "clk_1m" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+IO_LOC "clk_100k" 13;                                              // Salida 100 kHz en el pin 13
+IO_PORT "clk_100k" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+IO_LOC "clk_1k" 14;                                                // Salida 1 kHz en el pin 14
+IO_PORT "clk_1k" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+IO_LOC "clk_10hz" 15;                                              // Salida 10 Hz en el pin 15
+IO_PORT "clk_10hz" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;
+
+IO_LOC "clk_1hz" 16;                                               // Salida 1 Hz en el pin 16
+IO_PORT "clk_1hz" IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8 BANK_VCCIO=1.8;

@@ -1,8 +1,8 @@
--d C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\impl\gwsynthesis\DisplayContador.vg
+-d C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\impl\gwsynthesis\DisplayContador.vg
 -p GW1NR-9C-QFN88P-6
 -pn GW1NR-LV9QN88PC6/I5
--cst C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\DisplayContador.cst
--cfg C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\impl\pnr\device.cfg
+-cst C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\DisplayContador.cst
+-cfg C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\impl\pnr\device.cfg
 -bit
 -tr
 -ph

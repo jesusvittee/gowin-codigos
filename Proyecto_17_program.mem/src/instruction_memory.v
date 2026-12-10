@@ -12,7 +12,7 @@ module instruction_memory (    input  wire [5:0]  address,     // Dirección de 
         //$readmemh("program.hex", rom);
 
         // Opción 2: Cargar desde un archivo de valores Binarios
-        $readmemb("program.mem", rom);
+        $readmemb("program02.mem", rom);
     end
 
     // Lectura asíncrona de la instrucción

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="30(0)" T_Alu="28(0)" T_Lut="2(0)">
+ <SubModule name="instanceDivFrec01" Register="22" Alu="21" Lut="1" T_Register="22(22)" T_Alu="21(21)" T_Lut="1(1)"/>
+ <SubModule name="instanceCont5bits" Register="8" Alu="7" Lut="1" T_Register="8(8)" T_Alu="7(7)" T_Lut="1(1)"/>
+</Module>

@@ -16,5 +16,8 @@
         <File path="src/register_file.v" type="file.verilog" enable="1"/>
         <File path="src/microprocesador4bits.cst" type="file.cst" enable="1"/>
         <File path="src/program.mem" type="file.other" enable="1"/>
+        <File path="src/program01.mem" type="file.other" enable="1"/>
+        <File path="src/program02.mem" type="file.other" enable="1"/>
+        <File path="src/program03.mem" type="file.other" enable="1"/>
     </FileList>
 </Project>

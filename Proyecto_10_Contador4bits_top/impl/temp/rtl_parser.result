@@ -1,15 +1,15 @@
 [
  {
   "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/top.v",
-  "InstLine" : 1,
+  "InstLine" : 3,
   "InstName" : "top",
   "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/top.v",
-  "ModuleLine" : 1,
+  "ModuleLine" : 3,
   "ModuleName" : "top",
   "SubInsts" : [
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/top.v",
-    "InstLine" : 12,
+    "InstLine" : 15,
     "InstName" : "instanceDivFrec01",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/clkdvi.v",
     "ModuleLine" : 3,
@@ -17,10 +17,10 @@
    },
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/top.v",
-    "InstLine" : 19,
+    "InstLine" : 22,
     "InstName" : "instanceCont4bits",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_10_Contador4bits_top/src/contador4bits.v",
-    "ModuleLine" : 1,
+    "ModuleLine" : 14,
     "ModuleName" : "contador4bits"
    }
   ]

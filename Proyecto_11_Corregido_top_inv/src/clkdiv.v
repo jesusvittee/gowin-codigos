@@ -1,17 +1,23 @@
+// Módulo: clkdiv (Divisor de frecuencia)
+// Descripción: Divide la frecuencia del reloj base utilizando un contador binario de 28 bits.
 module clkdiv (
-    input wire clk,
-    input wire clr,
-    output wire clk020 // q[26]
+    input  wire clk,     // Reloj maestro de entrada
+    input  wire clr,     // Reset asíncrono activo en alto
+    output wire clk020   // Salida de reloj dividida (bit 23 del contador)
 );
-reg [27:0] q;
 
-always @(posedge clk or posedge clr) // siempre que cambia el clk o el clr, se ejecuta el bloque
-    begin
-        if (clr == 1)
-            q <= 0;
+    // Registro contador de 28 bits
+    reg [27:0] q;
+
+    // Lógica secuencial: incremento síncrono y limpieza asíncrona
+    always @(posedge clk or posedge clr) begin
+        if (clr == 1'b1)
+            q <= 28'd0;       // Reinicia el contador a cero
         else
-            q <= q + 1;
-        end
-    
-    assign clk020 = q[23]; 
+            q <= q + 1'b1;    // Incrementa en cada flanco positivo de reloj
+    end
+
+    // Asignación continua de la salida dividida (Frecuencia base / 2^24)
+    assign clk020 = q[23];
+
 endmodule

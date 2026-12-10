@@ -4,16 +4,16 @@
     <Version>beta</Version>
     <Device id="GW1NR-9C" package="QFN88P" speed="6" partNumber="GW1NR-LV9QN88PC6/I5"/>
     <FileList>
-        <File path="C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\clkdiv.v" type="verilog"/>
-        <File path="C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\top.v" type="verilog"/>
-        <File path="C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\contador4bits.v" type="verilog"/>
-        <File path="C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\src\Display7Segmentos.v" type="verilog"/>
+        <File path="C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\Display7Segmentos.v" type="verilog"/>
+        <File path="C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\clkdiv.v" type="verilog"/>
+        <File path="C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\contador4bits.v" type="verilog"/>
+        <File path="C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\src\top.v" type="verilog"/>
     </FileList>
     <OptionList>
         <Option type="disable_insert_pad" value="0"/>
         <Option type="global_freq" value="50.000"/>
         <Option type="looplimit" value="2000"/>
-        <Option type="output_file" value="C:\Users\prueb\OneDrive\Desktop\Archivos del Tec\Tecnologico de Pachuca\5to Semestre\3. Arquitectura de Computadoras\1ra Unidad\Programas de Gowin\DisplayContador\impl\gwsynthesis\DisplayContador.vg"/>
+        <Option type="output_file" value="C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_14_Display7SegmentosContador0-9\impl\gwsynthesis\DisplayContador.vg"/>
         <Option type="print_all_synthesis_warning" value="0"/>
         <Option type="ram_rw_check" value="0"/>
         <Option type="vcc" value="1.2"/>

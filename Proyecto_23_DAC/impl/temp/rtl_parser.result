@@ -9,7 +9,15 @@
   "SubInsts" : [
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
-    "InstLine" : 16,
+    "InstLine" : 22,
+    "InstName" : "u_div_clase",
+    "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/clkdiv.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "clkdiv"
+   },
+   {
+    "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
+    "InstLine" : 32,
     "InstName" : "u_selector",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/selector_cancion.v",
     "ModuleLine" : 1,
@@ -17,7 +25,7 @@
    },
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
-    "InstLine" : 24,
+    "InstLine" : 40,
     "InstName" : "u_memoria",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/memoria_partitura.v",
     "ModuleLine" : 1,
@@ -25,7 +33,7 @@
    },
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
-    "InstLine" : 31,
+    "InstLine" : 47,
     "InstName" : "u_secuenciador",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/secuenciador.v",
     "ModuleLine" : 1,
@@ -33,7 +41,7 @@
    },
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
-    "InstLine" : 40,
+    "InstLine" : 56,
     "InstName" : "u_generador",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/generador_onda.v",
     "ModuleLine" : 1,
@@ -41,11 +49,85 @@
    },
    {
     "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
-    "InstLine" : 47,
+    "InstLine" : 63,
     "InstName" : "u_i2c",
     "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_i2c.v",
     "ModuleLine" : 1,
     "ModuleName" : "controlador_i2c"
+   },
+   {
+    "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
+    "InstLine" : 71,
+    "InstName" : "u_hdmi",
+    "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "controlador_hdmi",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 81,
+      "InstName" : "u_rom1",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen1/rom_imagen1.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "rom_imagen1"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 82,
+      "InstName" : "u_rom2",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen2/rom_imagen2.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "rom_imagen2"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 83,
+      "InstName" : "u_rom3",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen3/rom_imagen3.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "rom_imagen3"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 84,
+      "InstName" : "u_rom4",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen4/rom_imagen4.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "rom_imagen4"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 85,
+      "InstName" : "u_rom5",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen5/rom_imagen5.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "rom_imagen5"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 108,
+      "InstName" : "u_enc_b",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/codificador_tmds.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "codificador_tmds"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 109,
+      "InstName" : "u_enc_g",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/codificador_tmds.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "codificador_tmds"
+     },
+     {
+      "InstFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
+      "InstLine" : 110,
+      "InstName" : "u_enc_r",
+      "ModuleFile" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/codificador_tmds.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "codificador_tmds"
+     }
+    ]
    }
   ]
  }

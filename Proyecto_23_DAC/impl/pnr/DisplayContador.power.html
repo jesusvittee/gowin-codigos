@@ -89,7 +89,7 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td class="label">Created Time</td>
-<td>Thu Dec 10 10:24:14 2026
+<td>Mon Dec 14 18:50:27 2026
 </td>
 </tr>
 <tr>
@@ -161,15 +161,15 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <table class="summary_table">
 <tr>
 <td class="label">Total Power (mW)</td>
-<td>26.593</td>
+<td>34.788</td>
 </tr>
 <tr>
 <td class="label">Quiescent Power (mW)</td>
-<td>26.088</td>
+<td>27.127</td>
 </tr>
 <tr>
 <td class="label">Dynamic Power (mW)</td>
-<td>0.504</td>
+<td>7.661</td>
 </tr>
 <tr>
 <td class="label">Psram Power (mW)</td>
@@ -180,7 +180,7 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <table class="summary_table">
 <tr>
 <td class="label">Junction Temperature</td>
-<td>25.537</td>
+<td>25.712</td>
 </tr>
 <tr>
 <td class="label">Theta JA</td>
@@ -188,7 +188,7 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td class="label">Max Allowed Ambient Temperature</td>
-<td>84.463</td>
+<td>84.288</td>
 </tr>
 </table>
 <h2><a name="Supply_Summary">Supply Information:</a></h2>
@@ -203,30 +203,30 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <tr>
 <td>VCC</td>
 <td>1.200</td>
-<td>0.126</td>
-<td>3.501</td>
-<td>4.352</td>
+<td>4.771</td>
+<td>3.510</td>
+<td>9.937</td>
 </tr>
 <tr>
 <td>VCCX</td>
 <td>3.300</td>
-<td>0.056</td>
+<td>0.294</td>
 <td>5.000</td>
-<td>16.683</td>
+<td>17.472</td>
 </tr>
 <tr>
 <td>VCCIO18</td>
 <td>1.800</td>
-<td>0.009</td>
-<td>0.739</td>
-<td>1.345</td>
+<td>0.005</td>
+<td>0.217</td>
+<td>0.399</td>
 </tr>
 <tr>
 <td>VCCIO33</td>
 <td>3.300</td>
-<td>0.047</td>
-<td>1.229</td>
-<td>4.212</td>
+<td>0.290</td>
+<td>1.825</td>
+<td>6.980</td>
 </tr>
 </table>
 <h1><a name="Detail">Power Details</a></h1>
@@ -240,15 +240,27 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td>Logic</td>
-<td>0.081</td>
+<td>0.144</td>
 <td>NA</td>
-<td>6.250</td>
+<td>3.230</td>
 </tr>
 <tr>
 <td>IO</td>
-<td>5.940
-<td>5.520
-<td>13.750
+<td>9.595
+<td>7.289
+<td>7.478
+</tr>
+<tr>
+<td>BSRAM</td>
+<td>1.691
+<td>NA</td>
+<td>NA</td>
+</tr>
+<tr>
+<td>PLL</td>
+<td>3.515
+<td>NA</td>
+<td>NA</td>
 </tr>
 </table>
 <h2><a name="By_Hierarchy">Power By Hierarchy:</a></h2>
@@ -260,20 +272,60 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td>navidad_dac</td>
-<td>0.081</td>
-<td>0.081(0.081)</td>
+<td>5.349</td>
+<td>5.349(5.349)</td>
 <tr>
 <td>navidad_dac/u_generador/</td>
+<td>0.013</td>
+<td>0.013(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/</td>
+<td>5.306</td>
+<td>5.306(1.778)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_enc_b/</td>
+<td>0.030</td>
+<td>0.030(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_enc_g/</td>
 <td>0.027</td>
 <td>0.027(0.000)</td>
 <tr>
+<td>navidad_dac/u_hdmi/u_enc_r/</td>
+<td>0.029</td>
+<td>0.029(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_rom1/</td>
+<td>0.319</td>
+<td>0.319(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_rom2/</td>
+<td>0.319</td>
+<td>0.319(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_rom3/</td>
+<td>0.319</td>
+<td>0.319(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_rom4/</td>
+<td>0.415</td>
+<td>0.415(0.000)</td>
+<tr>
+<td>navidad_dac/u_hdmi/u_rom5/</td>
+<td>0.319</td>
+<td>0.319(0.000)</td>
+<tr>
 <td>navidad_dac/u_i2c/</td>
-<td>0.009</td>
-<td>0.009(0.000)</td>
+<td>0.005</td>
+<td>0.005(0.000)</td>
+<tr>
+<td>navidad_dac/u_memoria/</td>
+<td>0.005</td>
+<td>0.005(0.000)</td>
 <tr>
 <td>navidad_dac/u_secuenciador/</td>
-<td>0.045</td>
-<td>0.045(0.000)</td>
+<td>0.020</td>
+<td>0.020(0.000)</td>
 <tr>
 <td>navidad_dac/u_selector/</td>
 <td>0.000</td>
@@ -287,9 +339,24 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <th class="label">Total Dynamic Power(mW)</th>
 </tr>
 <tr>
+<td>u_hdmi/u_div_pixel/CLKOUT.default_gen_clk</td>
+<td>25.200</td>
+<td>1.793</td>
+</tr>
+<tr>
 <td>clk</td>
-<td>50.000</td>
-<td>0.084</td>
+<td>27.000</td>
+<td>3.559</td>
+</tr>
+<tr>
+<td>NO CLOCK DOMAIN</td>
+<td>0.000</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td>u_hdmi/u_pll_hdmi/CLKOUT.default_gen_clk</td>
+<td>126.000</td>
+<td>0.002</td>
 </tr>
 </table>
 </div><!-- content -->

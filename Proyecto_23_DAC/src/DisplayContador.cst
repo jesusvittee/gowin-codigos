@@ -22,3 +22,44 @@ IO_PORT "sda" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
 
 IO_LOC "scl" 27;
 IO_PORT "scl" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+// --- 8 LEDs: Salida de Memoria ROM (dato_rom[7:0]) ---
+// Bits [3:0] = Duración de la nota
+IO_LOC "leds_memoria[0]" 28;
+IO_PORT "leds_memoria[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[1]" 29;
+IO_PORT "leds_memoria[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[2]" 30;
+IO_PORT "leds_memoria[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[3]" 31;
+IO_PORT "leds_memoria[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+// Bits [7:4] = Código binario de la nota (0 a 10)
+IO_LOC "leds_memoria[4]" 32;
+IO_PORT "leds_memoria[4]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[5]" 33;
+IO_PORT "leds_memoria[5]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[6]" 34;
+IO_PORT "leds_memoria[6]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "leds_memoria[7]" 35;
+IO_PORT "leds_memoria[7]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+
+// --- SALIDA HDMI (Tang Nano 9K) ---
+IO_LOC "tmds_clk_p" 69,68;
+IO_PORT "tmds_clk_p" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "tmds_data_p[0]" 71,70;
+IO_PORT "tmds_data_p[0]" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "tmds_data_p[1]" 73,72;
+IO_PORT "tmds_data_p[1]" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "tmds_data_p[2]" 75,74;
+IO_PORT "tmds_data_p[2]" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;

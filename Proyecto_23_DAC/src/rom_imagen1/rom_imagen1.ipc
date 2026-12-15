@@ -1,0 +1,15 @@
+[General]
+ipc_version=4
+file=rom_imagen1
+module=rom_imagen1
+target_device=gw1nr9c-004
+type=ram_prom
+version=1.0
+
+[Config]
+DEPTH=4096
+LANG=0
+MEM_FILE=../memoria1.mi
+READ=0
+RESET_MODE=true
+WIDTH=16

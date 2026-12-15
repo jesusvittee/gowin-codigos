@@ -1,17 +1,39 @@
 GowinSynthesis start
 Running parser ...
-Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\selector_cancion.v'
-Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\memoria_partitura.v'
-Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\secuenciador.v'
-Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\generador_onda.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\codificador_tmds.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v'
 Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_i2c.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\generador_onda.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\memoria_partitura.v'
 Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\navidad_dac.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\secuenciador.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\selector_cancion.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen5\rom_imagen5.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen1\rom_imagen1.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen2\rom_imagen2.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen3\rom_imagen3.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen4\rom_imagen4.v'
+Analyzing Verilog file 'C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\clkdiv.v'
 Compiling module 'navidad_dac'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\navidad_dac.v":1)
+Compiling module 'clkdiv'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\clkdiv.v":1)
+WARN  (EX3791) : Expression size 29 truncated to fit in target size 28("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\clkdiv.v":17)
 Compiling module 'selector_cancion'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\selector_cancion.v":1)
 Compiling module 'memoria_partitura'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\memoria_partitura.v":1)
 Compiling module 'secuenciador'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\secuenciador.v":1)
 Compiling module 'generador_onda'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\generador_onda.v":1)
 Compiling module 'controlador_i2c'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_i2c.v":1)
+WARN  (EX3073) : Port 'CLKOUTP' remains unconnected for this instance("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":38)
+Compiling module 'controlador_hdmi'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":1)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 10("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":74)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 10("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":75)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":76)
+Compiling module 'rom_imagen1'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen1\rom_imagen1.v":10)
+Compiling module 'rom_imagen2'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen2\rom_imagen2.v":10)
+Compiling module 'rom_imagen3'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen3\rom_imagen3.v":10)
+Compiling module 'rom_imagen4'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen4\rom_imagen4.v":10)
+WARN  (EX3670) : Actual bit length 12 differs from formal bit length 13 for port 'ad'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\controlador_hdmi.v":84)
+Compiling module 'rom_imagen5'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\rom_imagen5\rom_imagen5.v":10)
+Compiling module 'codificador_tmds'("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\codificador_tmds.v":1)
 NOTE  (EX0101) : Current top module is "navidad_dac"
 [5%] Running netlist conversion ...
 Running device independent optimization ...
@@ -29,7 +51,7 @@ Running technical mapping ...
 [75%] Tech-Mapping Phase 2 completed
 [80%] Tech-Mapping Phase 3 completed
 [90%] Tech-Mapping Phase 4 completed
-WARN  (NL0002) : The module "memoria_partitura" instantiated to "u_memoria" is swept in optimizing("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\navidad_dac.v":28)
+WARN  (NL0002) : The module "clkdiv" instantiated to "u_div_clase" is swept in optimizing("C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\src\navidad_dac.v":26)
 [95%] Generate netlist file "C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\impl\gwsynthesis\DisplayContador.vg" completed
 [100%] Generate report file "C:\Users\nicol\OneDrive\Documentos\AGOST  DIC 2026\ARQ COMPU\Proyectos En Gowin\Proyecto_23_DAC\impl\gwsynthesis\DisplayContador_syn.rpt.html" completed
 GowinSynthesis finish

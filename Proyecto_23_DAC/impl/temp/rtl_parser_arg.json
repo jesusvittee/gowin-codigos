@@ -2,19 +2,15 @@
  "Device" : "GW1NR-9C",
  "Files" : [
   {
-   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/selector_cancion.v",
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/clkdiv.v",
    "Type" : "verilog"
   },
   {
-   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/memoria_partitura.v",
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/codificador_tmds.v",
    "Type" : "verilog"
   },
   {
-   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/secuenciador.v",
-   "Type" : "verilog"
-  },
-  {
-   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/generador_onda.v",
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/controlador_hdmi.v",
    "Type" : "verilog"
   },
   {
@@ -22,7 +18,43 @@
    "Type" : "verilog"
   },
   {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/generador_onda.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/memoria_partitura.v",
+   "Type" : "verilog"
+  },
+  {
    "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/navidad_dac.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen1/rom_imagen1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen2/rom_imagen2.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen3/rom_imagen3.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen4/rom_imagen4.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/rom_imagen5/rom_imagen5.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/secuenciador.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/nicol/OneDrive/Documentos/AGOST  DIC 2026/ARQ COMPU/Proyectos En Gowin/Proyecto_23_DAC/src/selector_cancion.v",
    "Type" : "verilog"
   }
  ],

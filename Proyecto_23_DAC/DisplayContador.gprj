@@ -5,11 +5,18 @@
     <Version>5</Version>
     <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
     <FileList>
+        <File path="src/clkdiv.v" type="file.verilog" enable="1"/>
+        <File path="src/codificador_tmds.v" type="file.verilog" enable="1"/>
+        <File path="src/controlador_hdmi.v" type="file.verilog" enable="1"/>
         <File path="src/controlador_i2c.v" type="file.verilog" enable="1"/>
         <File path="src/generador_onda.v" type="file.verilog" enable="1"/>
         <File path="src/memoria_partitura.v" type="file.verilog" enable="1"/>
         <File path="src/navidad_dac.v" type="file.verilog" enable="1"/>
-        <File path="src/potenciometro8bits.v" type="file.verilog" enable="0"/>
+        <File path="src/rom_imagen1/rom_imagen1.v" type="file.verilog" enable="1"/>
+        <File path="src/rom_imagen2/rom_imagen2.v" type="file.verilog" enable="1"/>
+        <File path="src/rom_imagen3/rom_imagen3.v" type="file.verilog" enable="1"/>
+        <File path="src/rom_imagen4/rom_imagen4.v" type="file.verilog" enable="1"/>
+        <File path="src/rom_imagen5/rom_imagen5.v" type="file.verilog" enable="1"/>
         <File path="src/secuenciador.v" type="file.verilog" enable="1"/>
         <File path="src/selector_cancion.v" type="file.verilog" enable="1"/>
         <File path="src/DisplayContador.cst" type="file.cst" enable="1"/>

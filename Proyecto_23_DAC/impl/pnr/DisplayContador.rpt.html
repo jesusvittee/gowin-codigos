@@ -83,7 +83,7 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td class="label">Created Time</td>
-<td>Thu Dec 10 10:24:14 2026
+<td>Mon Dec 14 18:50:27 2026
 </td>
 </tr>
 <tr>
@@ -97,24 +97,24 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <tr>
 <td class="label">Place & Route Process</td>
 <td>Running placement:
-   Placement Phase 0: CPU time = 0h 0m 0.041s, Elapsed time = 0h 0m 0.04s
-   Placement Phase 1: CPU time = 0h 0m 0.108s, Elapsed time = 0h 0m 0.108s
-   Placement Phase 2: CPU time = 0h 0m 0.016s, Elapsed time = 0h 0m 0.016s
-   Placement Phase 3: CPU time = 0h 0m 0.962s, Elapsed time = 0h 0m 0.962s
-   Total Placement: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
+   Placement Phase 0: CPU time = 0h 0m 0.233s, Elapsed time = 0h 0m 0.233s
+   Placement Phase 1: CPU time = 0h 0m 0.015s, Elapsed time = 0h 0m 0.015s
+   Placement Phase 2: CPU time = 0h 0m 0.048s, Elapsed time = 0h 0m 0.049s
+   Placement Phase 3: CPU time = 0h 0m 0.559s, Elapsed time = 0h 0m 0.559s
+   Total Placement: CPU time = 0h 0m 0.855s, Elapsed time = 0h 0m 0.856s
 Running routing:
    Routing Phase 0: CPU time = 0h 0m 0.001s, Elapsed time = 0h 0m 0.001s
-   Routing Phase 1: CPU time = 0h 0m 0.2s, Elapsed time = 0h 0m 0.2s
-   Routing Phase 2: CPU time = 0h 0m 0.23s, Elapsed time = 0h 0m 0.23s
+   Routing Phase 1: CPU time = 0h 0m 0.141s, Elapsed time = 0h 0m 0.141s
+   Routing Phase 2: CPU time = 0h 0m 0.314s, Elapsed time = 0h 0m 0.314s
    Routing Phase 3: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s
-   Total Routing: CPU time = 0h 0m 0.431s, Elapsed time = 0h 0m 0.431s
+   Total Routing: CPU time = 0h 0m 0.456s, Elapsed time = 0h 0m 0.456s
 Generate output files:
    CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
 </td>
 </tr>
 <tr>
 <td class="label">Total Time and Memory Usage</td>
-<td>CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s, Peak memory usage = 301MB</td>
+<td>CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s, Peak memory usage = 338MB</td>
 </tr>
 </table>
 <br/>
@@ -129,12 +129,12 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">Logic</td>
-<td>254/8640</td>
-<td>3%</td>
+<td>782/8640</td>
+<td>10%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --LUT,ALU,ROM16</td>
-<td>254(205 LUT, 49 ALU, 0 ROM16)</td>
+<td>782(513 LUT, 269 ALU, 0 ROM16)</td>
 <td>-</td>
 </tr>
 <tr>
@@ -144,8 +144,8 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">Register</td>
-<td>108/6693</td>
-<td>2%</td>
+<td>174/6693</td>
+<td>3%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --Logic Register as Latch</td>
@@ -154,8 +154,8 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --Logic Register as FF</td>
-<td>106/6480</td>
-<td>2%</td>
+<td>172/6480</td>
+<td>3%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --I/O Register as Latch</td>
@@ -169,17 +169,17 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">CLS</td>
-<td>138/4320</td>
-<td>4%</td>
+<td>438/4320</td>
+<td>11%</td>
 </tr>
 <tr>
 <td class="label">I/O Port</td>
-<td>5/71</td>
-<td>8%</td>
+<td>21/71</td>
+<td>30%</td>
 </tr>
 <tr>
 <td class="label">I/O Buf</td>
-<td>5</td>
+<td>17</td>
 <td>-</td>
 </tr>
 <tr>
@@ -189,13 +189,23 @@ Generate output files:
 </tr>
 <tr>
 <td class="label"> &nbsp &nbsp --Output Buf</td>
-<td>2</td>
+<td>14</td>
 <td>-</td>
 </tr>
 <tr>
 <td class="label"> &nbsp &nbsp --Inout Buf</td>
 <td>0</td>
 <td>-</td>
+</tr>
+<tr>
+<td class="label">IOLOGIC</td>
+<td>4 OSER10<br/></td>
+<td>9%</td>
+</tr>
+<tr>
+<td class="label">BSRAM</td>
+<td>21 pROM<br/></td>
+<td>81%</td>
 </tr>
 </table>
 <h2><a name="I/O_Bank_Usage_Summary">I/O Bank Usage Summary:</a></h2>
@@ -206,11 +216,11 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">bank 1</td>
-<td>1/25</td><td>4%</td>
+<td>9/25</td><td>36%</td>
 </tr>
 <tr>
 <td class="label">bank 2</td>
-<td>2/23</td><td>9%</td>
+<td>10/23</td><td>44%</td>
 </tr>
 <tr>
 <td class="label">bank 3</td>
@@ -227,18 +237,28 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">PRIMARY</td>
+<td>2/8</td>
+<td>25%</td>
+</tr>
+<tr>
+<td class="label">LW</td>
 <td>1/8</td>
 <td>13%</td>
 </tr>
 <tr>
-<td class="label">LW</td>
-<td>0/8</td>
-<td>0%</td>
+<td class="label">GCLK_PIN</td>
+<td>2/3</td>
+<td>67%</td>
 </tr>
 <tr>
-<td class="label">GCLK_PIN</td>
-<td>1/3</td>
-<td>34%</td>
+<td class="label">CLKDIV</td>
+<td>1/8</td>
+<td>13%</td>
+</tr>
+<tr>
+<td class="label">rPLL</td>
+<td>1/2</td>
+<td>50%</td>
 </tr>
 </table>
 <br/>
@@ -252,7 +272,22 @@ Generate output files:
 <tr>
 <td class="label">clk_d</td>
 <td>PRIMARY</td>
-<td> TL BR BL</td>
+<td> TR TL BL</td>
+</tr>
+<tr>
+<td class="label">u_hdmi/clk_pixel</td>
+<td>PRIMARY</td>
+<td> TR TL BR BL</td>
+</tr>
+<tr>
+<td class="label">u_hdmi/pll_lock</td>
+<td>LW</td>
+<td> -</td>
+</tr>
+<tr>
+<td class="label">u_hdmi/clk_serial</td>
+<td>HCLK</td>
+<td>BANK0_BANK1_HCLK0</td>
 </tr>
 </table>
 <br/>
@@ -350,6 +385,234 @@ Generate output files:
 <td>OFF</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[0]</td>
+<td>-</td>
+<td>28/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB11[B]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[1]</td>
+<td>-</td>
+<td>29/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB13[A]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[2]</td>
+<td>-</td>
+<td>30/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB13[B]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[3]</td>
+<td>-</td>
+<td>31/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB15[A]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[4]</td>
+<td>-</td>
+<td>32/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB15[B]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[5]</td>
+<td>-</td>
+<td>33/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB23[A]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[6]</td>
+<td>-</td>
+<td>34/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB23[B]</td>
+<td>-</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">leds_memoria[7]</td>
+<td>-</td>
+<td>35/2</td>
+<td>Y</td>
+<td>out</td>
+<td>IOB29[A]</td>
+<td>GCLKT_4</td>
+<td>LVCMOS33</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">tmds_clk_p</td>
+<td>tmds_clk_n</td>
+<td>69,68/1</td>
+<td>Y</td>
+<td>out</td>
+<td>IOT42</td>
+<td>-</td>
+<td>LVCMOS33D</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">tmds_data_p[0]</td>
+<td>tmds_data_n[0]</td>
+<td>71,70/1</td>
+<td>Y</td>
+<td>out</td>
+<td>IOT41</td>
+<td>-</td>
+<td>LVCMOS33D</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">tmds_data_p[1]</td>
+<td>tmds_data_n[1]</td>
+<td>73,72/1</td>
+<td>Y</td>
+<td>out</td>
+<td>IOT39</td>
+<td>-</td>
+<td>LVCMOS33D</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
+<td>NA</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td class="label">tmds_data_p[2]</td>
+<td>tmds_data_n[2]</td>
+<td>75,74/1</td>
+<td>Y</td>
+<td>out</td>
+<td>IOT38</td>
+<td>-</td>
+<td>LVCMOS33D</td>
+<td>8</td>
+<td>NONE</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
@@ -616,137 +879,137 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">75/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_p[2]</td>
+<td>out</td>
 <td>IOT38[A]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">74/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_n[2]</td>
+<td>out</td>
 <td>IOT38[B]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">73/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_p[1]</td>
+<td>out</td>
 <td>IOT39[A]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">72/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_n[1]</td>
+<td>out</td>
 <td>IOT39[B]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">71/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_p[0]</td>
+<td>out</td>
 <td>IOT41[A]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">70/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_data_n[0]</td>
+<td>out</td>
 <td>IOT41[B]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">69/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_clk_p</td>
+<td>out</td>
 <td>IOT42[A]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">68/1</td>
-<td>-</td>
-<td>in</td>
+<td>tmds_clk_n</td>
+<td>out</td>
 <td>IOT42[B]</td>
 <td>-</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>LVCMOS33D</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
@@ -871,16 +1134,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">28/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[0]</td>
+<td>out</td>
 <td>IOB11[B]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -888,16 +1151,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">29/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[1]</td>
+<td>out</td>
 <td>IOB13[A]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -905,16 +1168,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">30/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[2]</td>
+<td>out</td>
 <td>IOB13[B]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -922,16 +1185,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">31/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[3]</td>
+<td>out</td>
 <td>IOB15[A]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -939,16 +1202,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">32/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[4]</td>
+<td>out</td>
 <td>IOB15[B]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -956,16 +1219,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">33/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[5]</td>
+<td>out</td>
 <td>IOB23[A]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -973,16 +1236,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">34/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[6]</td>
+<td>out</td>
 <td>IOB23[B]</td>
 <td>-</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
@@ -990,16 +1253,16 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">35/2</td>
-<td>-</td>
-<td>in</td>
+<td>leds_memoria[7]</td>
+<td>out</td>
 <td>IOB29[A]</td>
 <td>GCLKT_4</td>
 <td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
+<td>8</td>
 <td>NONE</td>
 <td>NA</td>
+<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>NA</td>
 <td>NA</td>
